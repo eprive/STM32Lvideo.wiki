@@ -7,7 +7,7 @@ The program also requires a standard peripheral library from STM, and a toolchai
 
 This program is a modified version of the program shown in my Youtube video at:
 
-                         [https://www.youtube.com/watch?v=Bg80o8ynzMY&t=2s](https://www.youtube.com/watch?v=Bg80o8ynzMY&t=2s)
+                         [https://www.youtube.com/watch?v=Bg80o8ynzMY&t=2s]
 
 
 Enhancements:
